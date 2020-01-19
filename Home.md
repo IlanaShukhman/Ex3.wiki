@@ -41,6 +41,10 @@ There is an empty constructor, and one that gets Dgraph, list of robots, and a l
 
 The purpose of this class is to play a game. On a road map, you will see robots and fruits. You can choose to move the robots manually, or let them move automatically. The winner is the one to eat the most fruits!
 
+### Data 
+
+This package contains the kml files, the maps used for the graph, and a table with the best scores we got.
+
 ## algorithms, dataStructure, utils
 
 To learn more about these packages: https://github.com/MikePeri/Graph/wiki
