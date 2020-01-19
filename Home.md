@@ -16,6 +16,10 @@ This class represent a fruit, which has a location, a value, a type and the edge
 
 ### GameServer
 
+This class represent the same Game Server information that give us the server.
+In this class we are simply parsing information from the server in Json format and build a Robot object
+This class have the same variables and methods such as:
+Constructors, Getters, Setters, init from Json, toString.
 
 
 
